@@ -1,0 +1,14 @@
+product_id,name,category,price_range,text
+1,Fresh Apples,Fruits,75–150,fresh apples fruits
+2,Ripe Bananas,Fruits,30–50,ripe bananas fruits
+3,Tomatoes,Vegetables,40–80,tomatoes vegetables
+4,Organic Milk,Dairy,25–48,organic milk dairy
+5,Whole Wheat Bread,Bakery,45,whole wheat bread bakery
+6,Eggs,Dairy,40–70,eggs dairy
+7,Spinach,Vegetables,25–45,spinach vegetables
+8,Cheddar Cheese,Dairy,110–200,cheddar cheese dairy
+9,Vitamin C Cream,Beauty and Wellness,399–699,vitamin c cream beauty and wellness
+10,Herbal Hair Oil,Beauty and Wellness,199–359,herbal hair oil beauty and wellness
+11,Face Mask Pack,Beauty and Wellness,249–449,face mask pack beauty and wellness
+12,Organic Bath Salts,Beauty and Wellness,299–549,organic bath salts beauty and wellness
+13,Stress Relief Candle,Beauty and Wellness,399–699,stress relief candle beauty and wellness

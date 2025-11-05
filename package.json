@@ -1,0 +1,27 @@
+{
+  "name": "grocery-mart-delivery",
+  "version": "1.0.0",
+  "description": "A modern food delivery app with fast checkout and real-time tracking",
+  "type": "module",
+  "main": "local-server.js",
+  "scripts": {
+    "start": "node local-server.js",
+    "dev": "node local-server.js",
+    "recommender": "cd recommender && python app.py"
+  },
+  "dependencies": {
+    "@clerk/clerk-js": "^5.99.0",
+    "@clerk/nextjs": "^6.33.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "node-fetch": "^3.3.2",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "vercel": "^41.0.2"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}

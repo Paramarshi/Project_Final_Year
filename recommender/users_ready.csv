@@ -1,0 +1,51 @@
+user_id,age,gender,location,preferred_category
+U001,48,F,Pune,Dairy
+U002,48,M,Chennai,Beauty and Wellness
+U003,25,F,Mumbai,Fruits
+U004,31,F,Delhi,Beauty and Wellness
+U005,32,F,Bengaluru,Bakery
+U006,37,F,Bengaluru,Beauty and Wellness
+U007,28,M,Bengaluru,Vegetables
+U008,42,F,Chennai,Fruits
+U009,44,F,Kolkata,Dairy
+U010,27,F,Chennai,Beauty and Wellness
+U011,43,F,Chennai,Beauty and Wellness
+U012,46,F,Chennai,Dairy
+U013,40,M,Chennai,Bakery
+U014,45,M,Kolkata,Fruits
+U015,23,F,Hyderabad,Bakery
+U016,35,F,Delhi,Vegetables
+U017,22,F,Mumbai,Fruits
+U018,29,F,Delhi,Vegetables
+U019,50,M,Chennai,Fruits
+U020,26,M,Pune,Dairy
+U021,20,M,Chennai,Vegetables
+U022,42,F,Kolkata,Beauty and Wellness
+U023,32,F,Hyderabad,Bakery
+U024,28,F,Bengaluru,Vegetables
+U025,39,M,Pune,Dairy
+U026,44,F,Chennai,Vegetables
+U027,37,F,Hyderabad,Bakery
+U028,29,M,Mumbai,Beauty and Wellness
+U029,34,F,Pune,Bakery
+U030,32,M,Mumbai,Beauty and Wellness
+U031,31,F,Bengaluru,Dairy
+U032,47,M,Bengaluru,Fruits
+U033,44,F,Hyderabad,Beauty and Wellness
+U034,26,M,Mumbai,Vegetables
+U035,40,F,Bengaluru,Dairy
+U036,34,F,Bengaluru,Dairy
+U037,45,M,Chennai,Dairy
+U038,20,F,Chennai,Vegetables
+U039,41,M,Hyderabad,Bakery
+U040,27,M,Mumbai,Fruits
+U041,33,F,Mumbai,Vegetables
+U042,50,M,Bengaluru,Fruits
+U043,50,F,Chennai,Fruits
+U044,20,F,Chennai,Beauty and Wellness
+U045,40,F,Chennai,Beauty and Wellness
+U046,38,F,Pune,Beauty and Wellness
+U047,18,M,Mumbai,Bakery
+U048,50,F,Chennai,Vegetables
+U049,39,M,Mumbai,Dairy
+U050,26,F,Bengaluru,Vegetables

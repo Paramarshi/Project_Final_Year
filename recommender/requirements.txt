@@ -1,0 +1,26 @@
+Add these dependencies to your file:
+flask
+pandas
+scikit-learn
+surprise
+numpy
+
+Install with:
+pip install -r requirements.txt
+
+
+Flow Summary
+
+Frontend (user_id, product_id)
+      ↓
+Flask API (app.py)
+      ↓
+hybrid_model.hybrid_recommend()
+      ↓
+Uses:
+  ├─ content_based.py (TF-IDF)
+  ├─ collaborative.py (SVD)
+  └─ demographic.py (User category)
+      ↓
+Returns final recommendations as JSON
+
